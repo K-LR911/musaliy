@@ -1,0 +1,16 @@
+{
+  "name": "islamic-discord-bot",
+  "version": "2.0.0",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "axios": "^1.6.2",
+    "node-cron": "^3.0.3",
+    "@discordjs/voice": "^0.16.0",
+    "moment-timezone": "^0.5.43"
+  }
+}
